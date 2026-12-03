@@ -1,0 +1,60 @@
+{
+  "notes": [
+    {
+      "title": "rmlrm",
+      "description": "r;fml",
+      "date": "03/12/2026",
+      "isFavorite": true,
+      "isDeleted": true,
+      "id": 2
+    },
+    {
+      "title": "irfan",
+      "description": "i like",
+      "date": "03/12/2026",
+      "isFavorite": true,
+      "isDeleted": false,
+      "id": 3
+    },
+    {
+      "title": "aatish",
+      "description": "hekllo",
+      "date": "03/12/2026",
+      "isFavorite": false,
+      "isDeleted": true,
+      "id": 4
+    },
+    {
+      "title": "abdulla",
+      "description": "hi",
+      "date": "03/12/2026",
+      "isFavorite": false,
+      "isDeleted": false,
+      "id": 5
+    },
+    {
+      "title": "darry",
+      "description": "vhgkhv h",
+      "date": "03/12/2026",
+      "isFavorite": true,
+      "isDeleted": true,
+      "id": 6
+    },
+    {
+      "title": "fgdfdf",
+      "description": "bb",
+      "date": "03/12/2026",
+      "isFavorite": false,
+      "isDeleted": false,
+      "id": 7
+    },
+    {
+      "title": "vishnu",
+      "description": "894830909884",
+      "date": "04/12/2026",
+      "isFavorite": false,
+      "isDeleted": true,
+      "id": 8
+    }
+  ]
+}
